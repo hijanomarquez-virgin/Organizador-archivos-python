@@ -1,11 +1,20 @@
-# Organizador de Archivos en Python
+# 🗂️ Organizador de Archivos en Python
 
-Script que organiza automáticamente archivos por tipo (imágenes, documentos, etc.).
+Script que automatiza la organización de archivos por tipo (imágenes, documentos, vídeos, etc.).
 
-## Cómo usarlo
-1. Ejecutar el script
-2. Introducir la ruta de la carpeta
+## 🚀 Funcionalidades
+- Clasificación automática por extensión
+- Creación de carpetas automática
+- Mejora la organización de archivos
+
+## 🛠️ Tecnologías
+- Python
+- Manejo de archivos (os, shutil)
+
+## ▶️ Cómo usarlo
+1. Ejecuta el script
+2. Introduce la ruta de la carpeta
 3. El programa organiza los archivos automáticamente
 
-## Tecnologías
-- Python
+## 📌 Autor
+Alejandro Hijano Márquez
